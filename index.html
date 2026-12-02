@@ -24,8 +24,8 @@
       <label for="motorName">Nombre del motor</label><input id="motorName" type="text" placeholder="p. ej. Motor A">
       <label for="voltage">Voltaje aplicado al motor (V)</label><input id="voltage" type="number" min="0" step="0.1" value="12">
       <div class="pair"><div><label for="pinionTeeth">Dientes del piñón</label><input id="pinionTeeth" type="number" min="1" value="12"></div><div><label for="crownTeeth">Dientes de la corona</label><input id="crownTeeth" type="number" min="1" value="48"></div></div>
-      <label for="pulses">Pulsos acústicos por vuelta</label><input id="pulses" type="number" min="1" value="1"><div class="formula" id="formula"></div>
-      <p class="smallnote">Si el tono detectado corresponde al paso de dientes, introduce el número de dientes de la rueda que genera ese sonido.</p></section>
+      <label for="pulses">Pulsos acústicos por vuelta</label><input id="pulses" type="number" min="1" step="0.01" value="30.45"><div class="formula" id="formula"></div>
+      <p class="smallnote">Corrección inicial de 30,45 para este motor: estimada a partir de la lectura acústica y unas 14.250 RPM esperadas a 9 V. Contrástala con un tacómetro para afinarla.</p></section>
     <section class="card"><div class="cardhead"><h2>Calibración rápida</h2></div><p class="smallnote">Si tienes una lectura de referencia de otro tacómetro, úsala para ajustar los pulsos por vuelta.</p>
       <label for="reference">RPM de referencia</label><input id="reference" inputmode="numeric" type="number" placeholder="p. ej. 18.000"><button class="button secondary" id="calibrate" style="width:100%;margin-top:11px">Calibrar con lectura actual</button>
       <div class="notice"><strong>Precisión:</strong> el sonido no garantiza que el pico detectado sea una vuelta del eje. La media reduce fluctuaciones, pero la lectura es orientativa. Para una medición fiable a 10.000–25.000 RPM, usa un sensor óptico o Hall.</div></section>
